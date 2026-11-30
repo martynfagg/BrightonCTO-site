@@ -1,6 +1,6 @@
 {
   "_comment": "This file is automatically updated by the GitHub Actions workflow (.github/workflows/fetch-events.yml). Do not edit manually.",
-  "_updated": "2026-11-29T15:12:56.208Z",
+  "_updated": "2026-11-30T18:34:36.740Z",
   "upcoming": [
     {
       "id": "314424362",
@@ -16,6 +16,21 @@
         "address": "10 Ship Street"
       },
       "location": "The Walrus Pub"
+    },
+    {
+      "id": "317640559",
+      "name": "Silicon Brighton Big Festive Meetup",
+      "date": "2026-12-10T18:00:00Z",
+      "duration": null,
+      "status": "upcoming",
+      "description": "As the year draws to a close, Silicon Brighton is hosting our Big Festive Meetup! A super informal evening bringing together everyone across all the meetup groups we support to celebrate the festive season. Catch up with friends you've met through the year, meet new faces from different corners of Brighton's tech community, and make connections for the year ahead. 🗓️ Thursday 10 December, 6pm to 9pm 📍 The Walrus, 10 Ship Street, Brighton 🍻 Meet us in the pub: buy your own drinks 🎄 Festive jumpers optional (but very much encouraged!) Everyone's welcome, whichever group you're part of. We'd love to see you there! About Silicon Brighton We're a community-led initiative with a mission to support digital growth in the South East. Propelled by a shared belief that we can achieve more collectively than on our own, we provide individuals with free opportunities for networking, training, up-skilling and development, helping people to take their careers and businesses forward. Learn more about us at https://siliconbrighton.com/",
+      "link": "https://www.meetup.com/brighton-cto/events/317640559/",
+      "rsvp_count": 1,
+      "venue": {
+        "name": "The Walrus",
+        "address": "10 Ship St, Brighton and Hove, Brighton BN1 1AD, UK"
+      },
+      "location": "The Walrus"
     },
     {
       "id": "317564278",
