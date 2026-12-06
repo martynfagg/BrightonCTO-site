@@ -1,6 +1,6 @@
 {
   "_comment": "This file is automatically updated by the GitHub Actions workflow (.github/workflows/fetch-events.yml). Do not edit manually.",
-  "_updated": "2026-12-05T15:17:17.076Z",
+  "_updated": "2026-12-06T15:20:15.502Z",
   "upcoming": [
     {
       "id": "314424362",
@@ -10,7 +10,7 @@
       "status": "upcoming",
       "description": "Come along to talk about common challenges in running a technology function.",
       "link": "https://www.meetup.com/brighton-cto/events/314424362/",
-      "rsvp_count": 6,
+      "rsvp_count": 8,
       "venue": {
         "name": "The Walrus Pub",
         "address": "10 Ship Street"
